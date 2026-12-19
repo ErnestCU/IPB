@@ -1,0 +1,6 @@
+{
+  "name": "Control IPB Ventas",
+  "description": "Aplicación para el control de ventas diarias con registro de métodos de pago, base de datos de productos, cálculo automático de ganancias y generación de informes PDF para el dueño del negocio.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
